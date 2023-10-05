@@ -10,7 +10,10 @@ Access control is a security feature which allows certain users to have control 
 
 - Role-Based Access Control (RBAC) - RBAC is the one of the most commonly used access control method, RBAC takes the approach of different users having different roles in a hierarchy of where higher roles will have more permissions and access to resources.
 
-- Discretionary Access Control (DAC) - DAC is pretty much used by everyone 
+- Discretionary Access Control (DAC) - the most well known example of DAC is smartphone applications, DAC is the restriction of access to objects based on the specifications of said object or the users/groups of which it belongs to. The owner of an application must ask the users permission to perform insecure activities.
+
+![image](https://github.com/Mical155/Wiki/assets/91061833/7088ccde-12c6-4d79-8737-08f3f704d178)
+
 
 
 
