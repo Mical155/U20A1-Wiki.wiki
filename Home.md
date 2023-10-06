@@ -14,6 +14,13 @@ Access control is a security feature which allows certain users to have control 
 
 ![image](https://github.com/Mical155/Wiki/assets/91061833/7088ccde-12c6-4d79-8737-08f3f704d178)
 
+### Anti-virus
+
+An anti-virus is a utility software that is used for preventing viruses and other malware from affecting your computer, this down via a scan which will identify any malware o your computer. There are many ant-virus software's that users are familiar with such as AVG, Avast and Norton etc. It is entirely the users responsibility for the anti-virus software that they are using is regularly updated, it is possible for anyone to enable the anti-virus software to receive updates automatically. There are many other features that these anti-virus software's can include:
+
+- Automatic scans - is a feature included on anti-virus software where the user can select a schedule for when the software will automatically scan the computer whether that be daily, weekly or monthly etc. This is used to prevent the user forgetting to start scans since the software will be capable of doing it itself.
+
+- Targeted scans -is a type of scan on anti-virus software which will only scan the folders/files that the user has chosen for the software to initiate the scan onto.
 
 
 
