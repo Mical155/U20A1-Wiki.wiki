@@ -38,6 +38,10 @@ A security policy is a set of rules created by an organization that determines t
 
 Organizations using these types of software leads to software licensing. Software licensing is what has control of how an organization can use any software that it purchases. Every software that an organization purchases will have a license agreement which contains the rules that say what can and can't be done with it, then obviously the organization agrees to that license and have to follow said rules whilst using the software.
 
+### Drive imaging
+
+
+
  
  
 
