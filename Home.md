@@ -20,7 +20,26 @@ An anti-virus is a utility software that is used for preventing viruses and othe
 
 - Automatic scans - is a feature included on anti-virus software where the user can select a schedule for when the software will automatically scan the computer whether that be daily, weekly or monthly etc. This is used to prevent the user forgetting to start scans since the software will be capable of doing it itself.
 
-- Targeted scans -is a type of scan on anti-virus software which will only scan the folders/files that the user has chosen for the software to initiate the scan onto.
+- Targeted scans - is a type of scan on anti-virus software which will only scan the folders/files that the user has chosen for the software to initiate the scan onto.
+
+- Deep scans - is another type of scan option for anti-virus software, deep scans are where the anti-virus will scan the entire computer for malware, it even goes as far as scanning hard drives, rootkits plus auto-start programs. This means the scan can potentially take longer to initiate as there is a lot more to scan.
+
+### Firewall
+
+A firewall is another utility software which is used for monitoring network traffic and will shield your computer from any malicious or unnecessary traffic. This means a firewall will also protect your computer from being hacked through the internet. This is a useful tool for protecting your computer from trojan sites as it will prevent trojans from downloading themselves to your computer in the first place, plus you can block trojan sites with the use of firewalls. 
+
+The way a firewall will monitor and deal with the network traffic will depend on how the user intends to use it or the security policies of the organization that is using it. Organizations will need to regularly make updates to the rules contained on the firewall and will need to keep it up-to-date. Plus they need to keep track of unauthorized users as managing the firewall is an important reasonability and there will be risks in allowing too much access. Organizations will also block sites to prevent their employees form being able to access them since they may contain malware.
+
+### Security Policy
+
+A security policy is a set of rules created by an organization that determines their approach to maintaining data confidentiality, integrity and availability. The security policy is kept on a document created by the organization for employees to refer to so the are reminded of what and what not to do in order to achieve these three principles of security. Any utility software used by the organization will obviously be used in certain ways depending on their expectations and rules within their security policy.
+
+### Software license
+
+Organizations using these types of software leads to software licensing. Software licensing is what has control of how an organization can use any software that it purchases. Every software that an organization purchases will have a license agreement which contains the rules that say what can and can't be done with it, then obviously the organization agrees to that license and have to follow said rules whilst using the software.
+
+ 
+ 
 
 
 
