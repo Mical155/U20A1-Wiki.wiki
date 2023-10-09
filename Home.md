@@ -28,7 +28,7 @@ An anti-virus is a utility software that is used for preventing viruses and othe
 
 A firewall is another utility software which is used for monitoring network traffic and will shield your computer from any malicious or unnecessary traffic. This means a firewall will also protect your computer from being hacked through the internet. This is a useful tool for protecting your computer from trojan sites as it will prevent trojans from downloading themselves to your computer in the first place, plus you can block trojan sites with the use of firewalls. 
 
-The way a firewall will monitor and deal with the network traffic will depend on how the user intends to use it or the security policies of the organization that is using it. Organizations will need to regularly make updates to the rules contained on the firewall and will need to keep it up-to-date. Plus they need to keep track of unauthorized users as managing the firewall is an important reasonability and there will be risks in allowing too much access. Organizations will also block sites to prevent their employees form being able to access them since they may contain malware.
+The way a firewall will monitor and deal with the network traffic will depend on how the user intends to use it or the security policies of the organization that is using it. Organizations will need to regularly make updates to the rules contained on the firewall in order to meet their needs. Plus, they need to keep track of unauthorized users as managing the firewall is an important reasonability and there will be risks in allowing too much access. Organizations will also block sites to prevent their employees form being able to access them since they may contain malware.
 
 ### Security Policy
 
@@ -40,7 +40,23 @@ Organizations using these types of software leads to software licensing. Softwar
 
 ### Drive imaging
 
+Drive imaging is the process of copying all of the contents from a drive and then storing all of this within a single compressed file. It is saved as an ISO (Identical Storage image of Optical media) file which is similar to a zip file, these files are then used for backing up data or storing data in a more practical way. 
 
+### Software tools
+
+When it comes to the software that organizations use for IT systems management and support, there are a variety of different tools used for these purposes such as the following:
+
+#### VNC software 
+
+VNC (Virtual Network Computing) softwware are open source applications which provide services for screen sharing purposes and this software is available on all operating systems such as Windows and Linux. There are a number of examples of VNC software such as the following:
+
+- Remote desktop - is a software that grants you the ability to use another desktop computer from a seperate computer you are using. This allows users to access any files/folders, run programs or applications as if they're physically there on the desktop computer they are connected to.
+
+- RADMIN - is a remote control software that allows users to connect and control computers in real-time. This allows users to access the same computer from multiple locations without actually having to physically be there, typically like remote desktop.
+
+- Mocha - is a javascript test framework software and is used for things such as rotoscoping, object removal and mesh tracking. Mocha features amny of its onw tools for creating visual effects such as advanced edge-snapping, image stabilizing, 3D camera solvers and more.
+
+ 
 
  
  
