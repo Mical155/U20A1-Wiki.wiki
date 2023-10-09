@@ -76,7 +76,7 @@ Troubleshooting is a process that is used for locating faults and the cause of t
 
 - Defrag - is the process of organizing storage on your computer by integrating files and data that are saved on your hard drive. When there is a lack of space on your drive to try and store an entire file, the will then be broken down into smaller pieces that are known as fragments, fragmentation is what reconstructs those fragments into a file. The organization done by fragmentation will improve and maintain a good hard drive speed as the unused space is made free.
 
-- Scandisks - is a utility which allows a computer to scan for any corrupted files or potential hard drive issues and it will even attempt to fix these problems. This utility is no longer available with recent versions of Windows OS and was replaced with a new version known as CHKDSK and it obviosuly has the same purposes as its predecessor.
+- Scandisks - is a utility which allows a computer to scan for any corrupted files or potential hard drive issues and it will even attempt to fix these problems. This utility is no longer available with recent versions of Windows OS and was replaced with a new version known as CHKDSK and it obviously has the same purposes as its predecessor.
 
 ### DISM and SFC 
 
