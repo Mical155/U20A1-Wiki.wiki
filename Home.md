@@ -54,7 +54,7 @@ VNC (Virtual Network Computing) softwware are open source applications which pro
 
 - RADMIN - is a remote control software that allows users to connect and control computers in real-time. This allows users to access the same computer from multiple locations without actually having to physically be there, typically like remote desktop.
 
-- Mocha - is a javascript test framework software and is used for things such as rotoscoping, object removal and mesh tracking. Mocha features amny of its onw tools for creating visual effects such as advanced edge-snapping, image stabilizing, 3D camera solvers and more.
+- Mocha - is a javascript test framework software and is used for things such as rotoscoping, object removal and mesh tracking. Mocha features many of its own tools for creating visual effects such as advanced edge-snapping, image stabilizing, 3D camera solvers and more.
 
  
 
