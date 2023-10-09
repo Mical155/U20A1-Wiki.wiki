@@ -1,6 +1,6 @@
 # Managing and supporting systems
 
-## Tools, systems and activities explanation
+## Systems and activities explanation
 
 ### Access Control
 
@@ -12,13 +12,11 @@ Access control is a security feature which allows certain users to have control 
 
 - Discretionary Access Control (DAC) - the most well known example of DAC is smartphone applications, DAC is the restriction of access to objects based on the specifications of said object or the users/groups of which it belongs to. The owner of an application must ask the users permission to perform insecure activities.
 
-![image](https://github.com/Mical155/Wiki/assets/91061833/7088ccde-12c6-4d79-8737-08f3f704d178)
-
 ### Anti-virus
 
 An anti-virus is a utility software that is used for preventing viruses and other malware from affecting your computer, this down via a scan which will identify any malware o your computer. There are many ant-virus software's that users are familiar with such as AVG, Avast and Norton etc. It is entirely the users responsibility for the anti-virus software that they are using is regularly updated, it is possible for anyone to enable the anti-virus software to receive updates automatically. There are many other features that these anti-virus software's can include:
 
-- Automatic scans - is a feature included on anti-virus software where the user can select a schedule for when the software will automatically scan the computer whether that be daily, weekly or monthly etc. This is used to prevent the user forgetting to start scans since the software will be capable of doing it itself.
+- Automatic scans - is a feature included on anti-virus software where the user can select a schedule for when the software will automatically scan the computer whether that be daily, weekly or monthly etc.
 
 - Targeted scans - is a type of scan on anti-virus software which will only scan the folders/files that the user has chosen for the software to initiate the scan onto.
 
@@ -42,19 +40,53 @@ Organizations using these types of software leads to software licensing. Softwar
 
 Drive imaging is the process of copying all of the contents from a drive and then storing all of this within a single compressed file. It is saved as an ISO (Identical Storage image of Optical media) file which is similar to a zip file, these files are then used for backing up data or storing data in a more practical way. 
 
-### Software tools
+## Software tools
 
 When it comes to the software that organizations use for IT systems management and support, there are a variety of different tools used for these purposes such as the following:
 
-#### VNC software 
+### VNC software 
 
-VNC (Virtual Network Computing) softwware are open source applications which provide services for screen sharing purposes and this software is available on all operating systems such as Windows and Linux. There are a number of examples of VNC software such as the following:
+VNC (Virtual Network Computing) software are open source applications which provide services for screen sharing purposes and this software is available on all operating systems such as Windows and Linux. There are a number of examples of VNC software such as the following:
 
-- Remote desktop - is a software that grants you the ability to use another desktop computer from a seperate computer you are using. This allows users to access any files/folders, run programs or applications as if they're physically there on the desktop computer they are connected to.
+- Remote desktop - is a software that grants you the ability to use another desktop computer from a separate computer you are using. This allows users to access any files/folders, run programs or applications as if they're physically there on the desktop computer they are connected to.
 
 - RADMIN - is a remote control software that allows users to connect and control computers in real-time. This allows users to access the same computer from multiple locations without actually having to physically be there, typically like remote desktop.
 
 - Mocha - is a javascript test framework software and is used for things such as rotoscoping, object removal and mesh tracking. Mocha features many of its own tools for creating visual effects such as advanced edge-snapping, image stabilizing, 3D camera solvers and more.
+
+### Network monitor software
+
+Network monitor softwares are applications that home the tools to track anything within a computer network such as the ata traffic, bandwidth, potential malware and more. There are many examples of network monitor softwares that are all used for this purpose such as Paessler PRTG, Solar Winds and ManageEngine etc. Here are the purposes of network monitor software in more detail:
+
+- Traffic monitoring - is the process of examining any incoming and outgoing data traffic within a network by using the the network monitor software mentioned. The purpose of the monitoring traffic is for the sake of tracking down any potential network issues to ensure good quality of service for applications and the bandwidth.
+
+- Network mapping - is the process of identifying all assets that are linked to a network, a network map is then created which is a diagram of the network with every single device that is connected to it. Network maps are beneficial as they provide detailed and an in-depth image on of the network infrastructure. 
+
+- Security - is essential when it comes to networks. Monitoring the network will improve the security as it places your crucial systems and devices under examination. This allow you to detect malware or any suspicious activity within the network, this improves the response time to incidents or cyber attacks allowing you to deal with the issue more quickly and efficiently.
+
+### Fault log database and report forms
+
+A fault log database is a table which stores the data of a reported fault which is received from a submitted report form from a random user. A report form is contains a variety of checkboxes for the user to fill in to specify the users contacts, the fault they have on their device and if they may need a technician, when the form is submitted it will be stored in the database so it the organization that owns the database can establish which user has which issue, they will also have an ID included in the database for identification.
+
+### Windows trouble-shooter
+
+Troubleshooting is a process that is used for locating faults and the cause of the faults within a computer, it is also used to provide a solution for fixing and solving the issues in order to restore any software to its original state. There are a variety of features and tools that come that are or can be included in the process of troubleshooting which are used for the purpose of problem solving:
+
+- Restoro - is a third party software tools that organizes computer performance will fix a number of errors which can be caused by malware. Unlike most other security softwares it is on-demand so it can be used to fix these issues straight after they have occurred. This will prevent the computers performance from decreasing due to errors caused by malware making it a smoother experience for users.
+
+- Defrag - is the process of organizing storage on your computer by integrating files and data that are saved on your hard drive. When there is a lack of space on your drive to try and store an entire file, the will then be broken down into smaller pieces that are known as fragments, fragmentation is what reconstructs those fragments into a file. The organization done by fragmentation will improve and maintain a good hard drive speed as the unused space is made free.
+
+- Scandisks - is a utility which allows a computer to scan for any corrupted files or potential hard drive issues and it will even attempt to fix these problems. This utility is no longer available with recent versions of Windows OS and was replaced with a new version known as CHKDSK and it obviosuly has the same purposes as its predecessor.
+
+### DISM and SFC 
+
+DISM (Deployment Image Servicing and Managment) - is a command-line tool which is for servicing and preparing desktop images and virtual hard drives. DISM commands can be used to gather information about windows image files. Then you can can capture and split these files with the use of DISM.
+
+SFC (System File Checker) - is another command-line tool which will allow you to repair corrupt windows files, it ill scan all the windows files and then replace the corrupted files with cached copies that have been taken from a compressed folder.
+
+
+
+
 
  
 
