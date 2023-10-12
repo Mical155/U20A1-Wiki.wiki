@@ -1,6 +1,6 @@
 # Managing and supporting systems
 
-## Systems and activities explanation
+## Systems and activities 
 
 ### Access Control
 
@@ -11,6 +11,10 @@ Access control is a security feature which allows certain users to have control 
 - Role-Based Access Control (RBAC) - RBAC is the one of the most commonly used access control method, RBAC takes the approach of different users having different roles in a hierarchy of where higher roles will have more permissions and access to resources.
 
 - Discretionary Access Control (DAC) - the most well known example of DAC is smartphone applications, DAC is the restriction of access to objects based on the specifications of said object or the users/groups of which it belongs to. The owner of an application must ask the users permission to perform insecure activities.
+
+### Why are access controls used?
+
+Access control methods have a number of reasons for they they are used. The main reason is they are used to maintain the confidentiality of data as they only allow certain users who are authorized to access certain data. It also ensures the integirty of data as this prevents unauthorized users for being able to make 
 
 ### Anti-virus
 
