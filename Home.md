@@ -14,17 +14,21 @@ Access control is a security feature which allows certain users to have control 
 
 ### Why are access controls used?
 
-Access control methods have a number of reasons for they they are used. The main reason is they are used to maintain the confidentiality of data as they only allow certain users who are authorized to access certain data. It also ensures the integirty of data as this prevents unauthorized users for being able to make 
+Access control methods have a number of reasons for they they are used. The main reason is they are used to maintain the confidentiality of data as they only allow certain users who are authorized to access certain data. It also ensures the integrity of data as this prevents unauthorized users from being able to make unauthorized changes to sensitive data and making complications for organizations. Accessibility is also ensured as access controls only allows users who actually need to use the data to access it and prevents those who don't.
 
 ### Anti-virus
 
-An anti-virus is a utility software that is used for preventing viruses and other malware from affecting your computer, this down via a scan which will identify any malware o your computer. There are many ant-virus software's that users are familiar with such as AVG, Avast and Norton etc. It is entirely the users responsibility for the anti-virus software that they are using is regularly updated, it is possible for anyone to enable the anti-virus software to receive updates automatically. There are many other features that these anti-virus software's can include:
+An anti-virus is a utility software that prevents viruses and other malware from affecting your computer, this is done via a scan which will identify any malware on your computer. There are many anti-virus software's that users are familiar with such as AVG, Avast and Norton etc. It is entirely the users responsibility for the anti-virus software that they are using is regularly updated, it is possible for anyone to enable automatic updates. There are many other features that these anti-virus software's can include:
 
 - Automatic scans - is a feature included on anti-virus software where the user can select a schedule for when the software will automatically scan the computer whether that be daily, weekly or monthly etc.
 
 - Targeted scans - is a type of scan on anti-virus software which will only scan the folders/files that the user has chosen for the software to initiate the scan onto.
 
 - Deep scans - is another type of scan option for anti-virus software, deep scans are where the anti-virus will scan the entire computer for malware, it even goes as far as scanning hard drives, rootkits plus auto-start programs. This means the scan can potentially take longer to initiate as there is a lot more to scan.
+
+### Why is anti-virus used?
+
+Anti-virus software is very reliable when it comes to improving security. It's very capable of being able to identify malware or threats almost anywhere within your computer system and it is also able to resolve the issue by isolating the identified malware. It is popular amongst organizations as it has he automatic scan feature which will make the software perform scan automatically so it saves the organization time. According to [Safety Detectives], (https://www.safetydetectives.com/blog/antivirus-statistics/#:~:text=Across%20the%20world%2C%20antivirus%20programs,of%20the%20COVID%2D19%20pandemic.)
 
 ### Firewall
 
