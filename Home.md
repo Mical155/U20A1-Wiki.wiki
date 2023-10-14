@@ -28,7 +28,7 @@ An anti-virus is a utility software that prevents viruses and other malware from
 
 ### Why is anti-virus used?
 
-Anti-virus software is very reliable when it comes to improving security. It's very capable of being able to identify malware or threats almost anywhere within your computer system and it is also able to resolve the issue by isolating the identified malware. It is popular amongst organizations as it has he automatic scan feature which will make the software perform scan automatically so it saves the organization time. According to Safety Detectives, across the world, anti-virus programs detect 350,000 viruses daily, plus cybercrime is up 600% due to the COVID-19 pandemic which lead to users making more use of anti-virus programs in the recent years.
+Anti-virus software is very reliable when it comes to improving security. It's very capable of being able to identify malware or threats almost anywhere within your computer system and it is also able to resolve the issue by isolating the identified malware. It is popular amongst organizations as it has he automatic scan feature which will make the software perform scan automatically so it saves the organization time. According to [Safety Detectives](https://www.safetydetectives.com/blog/antivirus-statistics/#:~:text=Across%20the%20world%2C%20antivirus%20programs,of%20the%20COVID%2D19%20pandemic.), across the world, anti-virus programs detect 350,000 viruses daily, plus cybercrime is up 600% due to the COVID-19 pandemic which lead to users making more use of anti-virus programs in the recent years.
 
 ### Firewall
 
@@ -78,19 +78,31 @@ VNC (Virtual Network Computing) software are open source applications which prov
 
 - Mocha - is a JavaScript test framework software and is used for things such as rotoscoping, object removal and mesh tracking. Mocha features many of its own tools for creating visual effects such as advanced edge-snapping, image stabilizing, 3D camera solvers and more.
 
+### Why is VNC software used?
+
+VNC software is used mainly because of the benefits of it saving users time and money. VNC saves you these to as it allows users to use more recent programs on older computers, therefore it saves you money as it lowers the hardware requirements. VNC will also save users time as it allows users to access files and applications on a computer without having to be physically present.
+
 ### Network monitor software
 
 Network monitor software's are applications that home the tools to track anything within a computer network such as the network traffic, bandwidth, potential malware and more. There are many examples of network monitor software's that are all used for this purpose such as Paessler PRTG, Solar Winds and Manage Engine etc. Here are the purposes of network monitor software in more detail:
 
-- Traffic monitoring - is the process of examining any incoming and outgoing data traffic within a network by using the the network monitor software mentioned. The purpose of the monitoring traffic is for the sake of tracking down any potential network issues to ensure good quality of service for applications and the bandwidth.
+- Traffic monitoring - is the process of examining any incoming and outgoing data traffic within a network by using the the network monitor software. The purpose of the monitoring traffic is for the sake of tracking down any potential network issues to ensure good quality of service for applications and the bandwidth.
 
 - Network mapping - is the process of identifying all assets that are linked to a network, a network map is then created which is a diagram of the network with every single device that is connected to it. Network maps are beneficial as they provide detailed and an in-depth image on of the network infrastructure. 
 
 - Security - is essential when it comes to networks. Monitoring the network will improve the security as it places your crucial systems and devices under examination. This allow you to detect malware or any suspicious activity within the network, this improves the response time to incidents or cyber attacks allowing you to deal with the issue more quickly and efficiently.
 
+### Why is network monitor software used?
+
+Network monitor software is very commonly used amongst organizations for their benefits on security and efficiencey. Network monitor software improves the security for organizations as it helps to identify potential threats before they can affect the organizations systems. This is why it is also efficient as it allows organizations to work the an unlikely chance of experiencing holdups from malware affecting their workflow and then having to deal with the issue. This will also save money as they wwont have to pay for any damages that have been caused by malware.
+
 ### Fault log database and report forms
 
 A fault log database is a table which stores the data of a reported fault which is received from a submitted report form from a random user. A report form is contains a variety of checkboxes for the user to fill in to specify the users contacts, the fault they have on their device and if they may need a technician, when the form is submitted it will be stored in the database so it the organization that owns the database can establish which user has which issue, they will also have an ID included in the database for identification.
+
+### Why are fault logs databases and report forms used?
+
+Fault log databases are very commonly used by organizations who speciallise in resolving computer faults. This is because databases are organized in a way that makes it easier for organizations to analyse and refer to, this also makes it quicker to manage data and make changes to the databases thus saving time. Report forms also improve efficiency as all the information entered on the report will then lead to the database automatically being recreated with the new information added. According to [AppMaster](https://appmaster.io/blog/10-reasons-why-your-business-needs-a-good-database), 95% of businesses currently require a database management system to ensure rapid growth.
 
 ### Windows trouble-shooter
 
@@ -102,11 +114,20 @@ Troubleshooting is a process that is used for locating faults and the cause of t
 
 - Scandisks - is a utility which allows a computer to scan for any corrupted files or potential hard drive issues and it will even attempt to fix these problems. This utility is no longer available with recent versions of Windows OS and was replaced with a new version known as CHKDSK and it obviously has the same purposes as its predecessor.
 
+### Why is Windows trouble-shooter used?
+
+Windows trouble-shooter has multiple reasons as to hy it is used by many users. Firstly, it is reliable for users who don't have great knowledge of computers as windows trouble-shooter automatically finds and fixes the problem for them and they wouldn't have to know how to fix it themselves. Secondly, trouble-shooter is best for the faults that are most commonly going to occur which would allow users to make more use out of it when it is needed and it will provide you with more solutions if neccessary.
+
 ### DISM and SFC 
 
 DISM (Deployment Image Servicing and Management) - is a command-line tool which is for servicing and preparing desktop images and virtual hard drives. DISM commands can be used to gather information about windows image files. Then you can can capture and split these files with the use of DISM.
 
 SFC (System File Checker) - is another command-line tool which will allow you to repair corrupt windows files, it ill scan all the windows files and then replace the corrupted files with cached copies that have been taken from a compressed folder.
+
+### Why is DISM and SFC used?
+
+DISM is mainly used for repairing files that are either out-of-date or corrupted which will prevent users from possibly losing any important data that they may need to view or use. SFC is used for the sme reason as DISM hich is repairing corrupted files to prevent the loss of data, anothr benefit is that if SFC is unable to resolve the issue, DISM gets employed so therefore it is unlikely for them to not be able to fix issues thu bing reliable.
+
 
 
 
