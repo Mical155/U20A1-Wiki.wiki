@@ -54,7 +54,7 @@ Organizations using these types of software leads to software licensing. Softwar
 
 ### Why are software licenses used?
 
-Software licenses are commonly used and seen throughout all used programs, this due to their importance and ensuring that software is being used legally by those who purchase/download it. Using unlicensed software is actually illegal as it makes your organization vulnerable to potential security threats. The lower chance of cyber attack as a result of using licensed software can even save organizations money and time as cyber attacks can cost you money in terms of damages and the loss of data or hardware, plus they can waste time as an organization will also need to take time to resolve the issue in order to get back on track.
+Software licenses are commonly used and seen throughout all used programs, this is due to their importance and ensuring that software is being used legally by those who purchase/download it. Using unlicensed software is actually illegal as it makes your organization vulnerable to potential security threats. The lower chance of cyber attack as a result of using licensed software can even save organizations money and time as cyber attacks can cost you money in terms of damages and the loss of data or hardware, plus they can waste time as an organization will also need to take time to resolve the issue in order to get back on track.
 
 ### Drive imaging
 
