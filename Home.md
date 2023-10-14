@@ -28,7 +28,7 @@ An anti-virus is a utility software that prevents viruses and other malware from
 
 ### Why is anti-virus used?
 
-Anti-virus software is very reliable when it comes to improving security. It's very capable of being able to identify malware or threats almost anywhere within your computer system and it is also able to resolve the issue by isolating the identified malware. It is popular amongst organizations as it has he automatic scan feature which will make the software perform scan automatically so it saves the organization time. According to [Safety Detectives](https://www.safetydetectives.com/blog/antivirus-statistics/#:~:text=Across%20the%20world%2C%20antivirus%20programs,of%20the%20COVID%2D19%20pandemic.), across the world, anti-virus programs detect 350,000 viruses daily, plus cyber-crime is up 600% due to the COVID-19 pandemic which lead to users making more use of anti-virus programs in the recent years.
+Anti-virus software is very reliable when it comes to improving security. It's very capable of being able to identify malware or threats almost anywhere within your computer system and it is also able to resolve the issue by isolating the identified malware. It is popular amongst organizations as it has the automatic scan feature which will make the software perform scan automatically so it saves the organization time. According to [Safety Detectives](https://www.safetydetectives.com/blog/antivirus-statistics/#:~:text=Across%20the%20world%2C%20antivirus%20programs,of%20the%20COVID%2D19%20pandemic.), across the world, anti-virus programs detect 350,000 viruses daily, plus cyber-crime is up 600% due to the COVID-19 pandemic which lead to users making more use of anti-virus programs in the recent years.
 
 ### Firewall
 
