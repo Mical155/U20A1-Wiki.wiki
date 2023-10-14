@@ -38,7 +38,7 @@ The way a firewall will monitor and deal with the network traffic will depend on
 
 ### Why are firewalls used?
 
-Firewalls are a very popular choice when it comes to security methods, especially amongst organizations. This is because firewalls will provide protection against any external cyber attacks which is a very common occurrence for organizations their data is a massive target for malicious users, organizations use the firewall to block access to suspicious websites to ensure their employees will aside by their security policies. Statistics on TrustRadius say that 95% of firewall buyers are satisfied with their firewall's feature set which highlights its reliability amongst organizations.
+Firewalls are a very popular choice when it comes to security methods, especially amongst organizations. This is because firewalls will provide protection against any external cyber attacks which is a very common occurrence for organizations as their data is a massive target for malicious users, organizations use the firewall to block access to suspicious websites to ensure their employees will aside by their security policies. Statistics on TrustRadius say that 95% of firewall buyers are satisfied with their firewall's feature set which highlights its reliability amongst organizations.
 
 ### Security Policy
 
