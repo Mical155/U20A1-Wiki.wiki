@@ -62,7 +62,7 @@ Drive imaging is the process of copying all of the contents from a drive and the
 
 ### Why is drive imaging used?
 
-Drive imaging is essential for ensuring the integrity and preventing the loss of sensitive data. Since drive imaging is used to for securing copies of storage devices, if a drive was to then be used for forensics the original data's integrity wouldn't be at risk since copies are being made of the drive that is currently in use without getting any data corruptions, therefore drive imaging is also used for its efficiency as it prevents obstacles like data corruptions from occurring.
+Drive imaging is essential for ensuring the integrity and preventing the loss of sensitive data. Since drive imaging is used for securing copies of storage devices, if a drive was to then be used for forensics the original data's integrity wouldn't be at risk since copies are being made of the drive that is currently in use without getting any data corruptions, therefore drive imaging is also used for its efficiency as it prevents obstacles like data corruptions from occurring.
 
 ## Software tools
 
