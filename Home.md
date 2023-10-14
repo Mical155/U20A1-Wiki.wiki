@@ -4,7 +4,7 @@
 
 ### Access Control
 
-Access control is a security feature which allows certain users to have control over who has access to certain resources. Specific levels of access can be applied to different users that give different levels of access such as being able to only view files, view and edit or being unable to access them. When it comes to access control there are three main types of access control:
+Access control is a security feature which allows certain users to have control over who has access to certain resources by providing them certain permissions. When it comes to access control there are three main types of access control:
 
 - Mandatory Access Control (MAC) - is an access control method where the access to resources is determined by the integrity levels. Different files and resources are added to an access control list where their integrity level will be defined.
 
@@ -14,7 +14,7 @@ Access control is a security feature which allows certain users to have control 
 
 ### Why are access controls used?
 
-Access control methods have a number of reasons for they they are used. The main reason is they are used to maintain the confidentiality of data as they only allow certain users who are authorized to access certain data. It also ensures the integrity of data as this prevents unauthorized users from being able to make unauthorized changes to sensitive data and making complications for organizations. Availability is also ensured as access controls only allows users who actually need to use the data to access it and prevents those who don't.
+Access control methods have a number of reasons for they they are used. The main reason is they are used to maintain the confidentiality of data as they only allow certain users who are authorized to access certain data. It also ensures the integrity of data as this prevents unauthorized users from being able to make unauthorized changes to sensitive data and making complications for organizations.
 
 ### Anti-virus
 
