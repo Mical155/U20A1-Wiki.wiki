@@ -126,7 +126,7 @@ SFC (System File Checker) - is another command-line tool which will allow you to
 
 ### Why is DISM and SFC used?
 
-DISM is mainly used for repairing files that are either out-of-date or corrupted which will prevent users from possibly losing any important data that they may need to view or use. SFC is used for the sme reason as DISM which is repairing corrupted files to prevent the loss of data, another benefit is that if SFC is unable to resolve the issue, DISM gets employed so therefore it is unlikely for them to not be able to fix issues thu bing reliable.
+DISM is mainly used for repairing files that are either out-of-date or corrupted which will prevent users from possibly losing any important data that they may need to view or use. SFC is used for the sme reason as DISM which is repairing corrupted files to prevent the loss of data, another benefit is that if SFC is unable to resolve the issue, DISM gets employed so therefore it is unlikely for them to not be able to fix issues thus being reliable tools.
 
 
 
