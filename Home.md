@@ -128,6 +128,13 @@ SFC (System File Checker) - is another command-line tool which will allow you to
 
 DISM is mainly used for repairing files that are either out-of-date or corrupted which will prevent users from possibly losing any important data that they may need to view or use. SFC is used for the sme reason as DISM which is repairing corrupted files to prevent the loss of data, another benefit is that if SFC is unable to resolve the issue, DISM gets employed so therefore it is unlikely for them to not be able to fix issues thus being reliable tools.
 
+### Drive Mapping
+
+A mapped drive is a shortcut to a driv that is found within a different computer. The shortcut thats on your computer will have its own letter that is assigned to so therefore it looks similar to a local hard drive. However all of the files on that drive are actually stored on a completely different computer.
+
+### Why is drive mapping used?
+
+Some local backup programs will allow users to make use of drive mapping, this allows users to backup files over a network to a different computer so multiple people can share access to the same file allowing users to do collaborative work. Plus, users can have the ability to backup data from any file they are accessing through a mapped drive instead of doing it from their local computer which makes drive mapping pretty efficient when it comes to backing up files.
 
 
 
