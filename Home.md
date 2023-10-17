@@ -136,6 +136,12 @@ A mapped drive is a shortcut to a driv that is found within a different computer
 
 Some local backup programs will allow users to make use of drive mapping, this allows users to backup files over a network to a different computer so multiple people can share access to the same file allowing users to do collaborative work. Plus, users can have the ability to backup data from any file they are accessing through a mapped drive instead of doing it from their local computer which makes drive mapping pretty efficient when it comes to backing up files.
 
+## Evaluation 
+
+The tools, systems and activitiees used for managing and supporting IT systems come with many benefits, but they can also possibly come with some cons that can affect your computer.
+
+The installation of some utility softwares such as anti-viruses and firewalls are mostly beneficial due to how much they protect your computer from security threats by identifying and dealing with malware. However, they can affect your performance by potentially sloing down your internet speed as an anti-virus is scanning your internet activity and a firewall makes use of the networking hardware. Overall, these to softwares bring more benefits than weaknesses to your computer system.
+
 
 
 
