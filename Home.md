@@ -130,7 +130,7 @@ DISM is mainly used for repairing files that are either out-of-date or corrupted
 
 ### Drive Mapping
 
-A mapped drive is a shortcut to a driv that is found within a different computer. The shortcut thats on your computer will have its own letter that is assigned to so therefore it looks similar to a local hard drive. However all of the files on that drive are actually stored on a completely different computer.
+A mapped drive is a shortcut to a drive that is found within a different computer. The shortcut thats on your computer will have its own letter that is assigned to so therefore it looks similar to a local hard drive. However all of the files on that drive are actually stored on a completely different computer.
 
 ### Why is drive mapping used?
 
@@ -141,6 +141,15 @@ Some local backup programs will allow users to make use of drive mapping, this a
 The tools, systems and activitiees used for managing and supporting IT systems come with many benefits, but they can also possibly come with some cons that can affect your computer.
 
 The installation of some utility softwares such as anti-viruses and firewalls are mostly beneficial due to how much they protect your computer from security threats by identifying and dealing with malware. However, they can affect your performance by potentially sloing down your internet speed as an anti-virus is scanning your internet activity and a firewall makes use of the networking hardware. Overall, these to softwares bring more benefits than weaknesses to your computer system.
+
+VNC is also a great tool as it saves users money and time buying hardware and having to access files on a computer without having to physically be there. However, VNC has a similar weakness to anti-virus and firewall where at times it can potentially be quite slow at times. This is because VNC relies on an internet connection in order to transmit data, so the speed of the your connection can affect the performance of the software. 
+
+All of these tools and systems can also be great for usabilty, for example windows trouble-shooter can automatically fix issues that your computer has which makes it an easier experience for users as they would not require knowledge of how to fix the issue as the software does it for them. Anti-virus also has this benefit as users can use automatic scans to have the software scan to the time they schedule it so they don't have to scan manually which saves them time.
+
+In conclusion, it is pretty important to find good stability between what these tools, softwares and systems offer. Using multiple of these softwares can affect performnace and usability in order to have good security so you should try to level out security, performance and usability in order to have the most smooth experience possible.
+
+
+
 
 
 
