@@ -1,6 +1,6 @@
 # Managing and supporting systems
 
-## Systems and activities 
+## Systems and activities and tools
 
 ### Access Control
 
@@ -18,7 +18,7 @@ Access control methods have a number of reasons for they they are used. The main
 
 ### Anti-virus
 
-An anti-virus is a utility software that prevents malware by scannig through your computer to identify them. Examples of anti-viruses are AVG, Norton and Avast etc. There are many features that these anti-virus software's can include:
+An anti-virus is a utility software that prevents malware by scanning through your computer to identify them. Examples of anti-viruses are AVG, Norton and Avast etc. There are many features that these anti-virus software's can include:
 
 - Automatic scans - is a feature included on anti-virus software where the user can select a schedule for when the software will automatically scan the computer whether that be daily, weekly or monthly etc.
 
@@ -61,8 +61,6 @@ Drive imaging is the process of copying all of the contents from a drive and the
 ### Why is drive imaging used?
 
 Drive imaging is essential for ensuring the integrity and preventing the loss of sensitive data. Since drive imaging is used for securing copies of storage devices, if a drive was to then be used for forensics the original data's integrity wouldn't be at risk since copies are being made of the drive that is currently in use without getting any data corruptions, therefore drive imaging is also used for its efficiency as it prevents obstacles like data corruptions from occurring.
-
-## Software tools
 
 When it comes to the software that organizations use for IT systems management and support, there are a variety of different tools used for these purposes such as the following:
 
