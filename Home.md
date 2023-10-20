@@ -6,7 +6,7 @@
 
 Access control is a security feature which allows certain users to have control over who has access to certain resources by providing them certain permissions. When it comes to access controls there are three main types of access control:
 
-- Mandatory Access Control (MAC) - is an access control method where the access to resources is determined by the integrity levels after being put through an access control list.
+- Mandatory Access Control (MAC) - is an access control method where the access to resources is determined by the objects integrity levels after being put through an access control list.
 
 - Role-Based Access Control (RBAC) - is where users are given different roles in a hierarchy of where higher roles will have more permissions and access to resources e.g. read only, read and edit etc.
 
