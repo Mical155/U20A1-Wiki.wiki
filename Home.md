@@ -38,7 +38,7 @@ The way a firewall will monitor and deal with the network traffic will depend on
 
 ### Why are firewalls used?
 
-Firewalls are a very popular choice when it comes to security methods, especially amongst organizations. This is because firewalls will provide protection against any external cyber attacks which is a very common occurrence for organizations as their data is a massive target for malicious users, organizations use the firewall to block access to suspicious websites to ensure their employees will aside by their security policies. Statistics on TrustRadius say that 95% of firewall buyers are satisfied with their firewall's feature set which highlights its reliability amongst organizations.
+Firewalls are a very popular choice when it comes to security methods, especially amongst organizations. This is because firewalls will provide protection against any external cyber attacks which is a very common occurrence for organizations as their data is a massive target for malicious users, organizations use the firewall to block access to suspicious websites to ensure their employees will aside by their security policies. Statistics on [TrustRadius](https://www.trustradius.com/vendor-blog/firewall-statistics-trends) say that 95% of firewall buyers are satisfied with their firewall's feature set which highlights its reliability amongst organizations.
 
 ### Security Policy
 
@@ -46,7 +46,7 @@ A security policy is a set of rules created by an organization that determines t
 
 ### Why are security policies used?
 
-Security policies are a very important feature in organizations for many reasons. They are a key aspect for an organization to maintain the confidentiality, integrity and availability as they are essentially rules for employees to follow in order to achieve these three principles. This prevents an organizations employees from making mistakes that can cost the organizations confidential data from being exposed or lost to cyber-criminals as they have the rules to refer to. From Statista's statistics, among the businesses in the UK with security policies, approximately 77% of them have policies that cover how its employees must store data.
+Security policies are a very important feature in organizations for many reasons. They are a key aspect for an organization to maintain the confidentiality, integrity and availability as they are essentially rules for employees to follow in order to achieve these three principles. This prevents an organizations employees from making mistakes that can cost the organizations confidential data from being exposed or lost to cyber-criminals as they have the rules to refer to. From the statistics on [Statista](https://www.statista.com/statistics/586638/most-common-cyber-security-policy-features-by-united-kingdom-uk-business/), among the businesses in the UK with security policies, approximately 77% of them have policies that cover how its employees must store data.
 
 ### Software license
 
@@ -54,7 +54,7 @@ Organizations using these types of software leads to software licensing. Softwar
 
 ### Why are software licenses used?
 
-Software licenses are commonly used and seen throughout all used programs, this is due to their importance and ensuring that software is being used legally by those who purchase/download it. Using unlicensed software is actually illegal as it makes your organization vulnerable to potential security threats. The lower chance of cyber attack as a result of using licensed software can even save organizations money and time as cyber attacks can cost you money in terms of damages and the loss of data or hardware, plus they can waste time as an organization will also need to take time to resolve the issue in order to get back on track.
+Software licenses are commonly used and seen throughout all used programs, this is due to their importance and ensuring that software is being used legally by those who purchase/download it. Using unlicensed software is actually illegal as it makes your organization vulnerable to potential security threats. The lower chance of cyber attack as a result of using licensed software can even save organizations money and time as cyber attacks can cost you money in terms of damages and the loss of data or hardware, plus this outcome can waste time as an organization will also need to take time to resolve the issue in order to get back on track.
 
 ### Drive imaging
 
@@ -106,7 +106,7 @@ Fault log databases are very commonly used by organizations who specializes in r
 
 ### Windows trouble-shooter
 
-Troubleshooting is a process that is used for locating faults and the cause of the faults within a computer, it is also used to provide a solution for fixing and solving the issues in order to restore any software to its original state. There are a number of features and other softwares that are used for similar purposes such as the following:
+Troubleshooting is a process that is used for locating faults and the cause of the faults within a computer, it is also used to provide a solution for fixing and solving the issues in order to restore any software to its original state. There are a number of features and other software's that are used for similar purposes such as the following:
 
 - Restoro - is a third party software tool that organizes computer performance and will fix a number of errors which can be caused by malware. Unlike most other security software's it is on-demand so it can be used to fix these issues straight after they have occurred. This will prevent the computers performance from decreasing due to errors caused by malware making it a smoother experience for users.
 
@@ -116,7 +116,7 @@ Troubleshooting is a process that is used for locating faults and the cause of t
 
 ### Why is Windows trouble-shooter used?
 
-Windows trouble-shooter has multiple reasons as to hy it is used by many users. Firstly, it is reliable for users who don't have great knowledge of computers as windows trouble-shooter automatically finds and fixes the problem for them and they wouldn't have to know how to fix it themselves. Secondly, trouble-shooter is best for the faults that are most commonly going to occur which would allow users to make more use out of it when it is needed and it will provide you with more solutions if necessary.
+Windows trouble-shooter has multiple reasons as to why it is used by many users. Firstly, it is reliable for users who don't have great knowledge of computers as windows trouble-shooter automatically finds and fixes the problem for them and they wouldn't have to know how to fix it themselves. Secondly, trouble-shooter is best for the faults that are most commonly going to occur which would allow users to make more use out of it when it is needed and it will provide you with more solutions if necessary.
 
 ### DISM and SFC 
 
@@ -126,11 +126,11 @@ SFC (System File Checker) - is another command-line tool which will allow you to
 
 ### Why is DISM and SFC used?
 
-DISM is mainly used for repairing files that are either out-of-date or corrupted which will prevent users from possibly losing any important data that they may need to view or use. SFC is used for the sme reason as DISM which is repairing corrupted files to prevent the loss of data, another benefit is that if SFC is unable to resolve the issue, DISM gets employed so therefore it is unlikely for them to not be able to fix issues thus being reliable tools.
+DISM is mainly used for repairing files that are either out-of-date or corrupted which will prevent users from possibly losing any important data that they may need to view or use. SFC is used for the same reason as DISM which is repairing corrupted files to prevent the loss of data, another benefit is that if SFC is unable to resolve the issue, DISM gets employed so therefore it is unlikely for them to not be able to fix issues thus being reliable tools.
 
 ### Drive Mapping
 
-A mapped drive is a shortcut to a drive that is found within a different computer. The shortcut thats on your computer will have its own letter that is assigned to so therefore it looks similar to a local hard drive. However all of the files on that drive are actually stored on a completely different computer.
+A mapped drive is a shortcut to a drive that is found within a different computer. The shortcut that's on your computer will have its own letter that is assigned to so therefore it looks similar to a local hard drive. However all of the files on that drive are actually stored on a completely different computer.
 
 ### Why is drive mapping used?
 
@@ -138,15 +138,15 @@ Some local backup programs will allow users to make use of drive mapping, this a
 
 ## Evaluation 
 
-The tools, systems and activitiees used for managing and supporting IT systems come with many benefits, but they can also possibly come with some cons that can affect your computer.
+The tools, systems and activities used for managing and supporting IT systems come with many benefits, but they can also possibly come with some cons that can affect your computer.
 
-The installation of some utility softwares such as anti-viruses and firewalls are mostly beneficial due to how much they protect your computer from security threats by identifying and dealing with malware. However, they can affect your performance by potentially sloing down your internet speed as an anti-virus is scanning your internet activity and a firewall makes use of the networking hardware. Overall, these to softwares bring more benefits than weaknesses to your computer system.
+The installation of some utility software's such as anti-viruses and firewalls are mostly beneficial due to how much they protect your computer from security threats by identifying and dealing with malware. However, they can affect your performance by potentially slowing down your internet speed as an anti-virus is scanning your internet activity and a firewall makes use of the networking hardware. Overall, these to software's bring more benefits than weaknesses to your computer system.
 
 VNC is also a great tool as it saves users money and time buying hardware and having to access files on a computer without having to physically be there. However, VNC has a similar weakness to anti-virus and firewall where at times it can potentially be quite slow at times. This is because VNC relies on an internet connection in order to transmit data, so the speed of the your connection can affect the performance of the software. 
 
-All of these tools and systems can also be great for usabilty, for example windows trouble-shooter can automatically fix issues that your computer has which makes it an easier experience for users as they would not require knowledge of how to fix the issue as the software does it for them. Anti-virus also has this benefit as users can use automatic scans to have the software scan to the time they schedule it so they don't have to scan manually which saves them time.
+All of these tools and systems can also be great for usability, for example windows trouble-shooter can automatically fix issues that your computer has which makes it an easier experience for users as they would not require knowledge of how to fix the issue as the software does it for them. Anti-virus also has this benefit as users can use automatic scans to have the software scan to the time they schedule it so they don't have to scan manually which saves them time.
 
-In conclusion, it is pretty important to find good stability between what these tools, softwares and systems offer. Using multiple of these softwares can affect performnace and usability in order to have good security so you should try to level out security, performance and usability in order to have the most smooth experience possible.
+In conclusion, it is pretty important to find good stability between what these tools, software's and systems offer. Using multiple of these software's can affect performance and usability in order to have good security so you should try your best to level out security, performance and usability in order to have the most smooth experience possible.
 
 
 
