@@ -4,13 +4,13 @@
 
 ### Access Control
 
-Access control is a security feature which allows certain users to have control over who has access to certain resources by providing them certain permissions. When it comes to access control there are three main types of access control:
+Access control is a security feature which allows certain users to have control over who has access to certain resources by providing them certain permissions. When it comes to access controls there are three main types of access control:
 
-- Mandatory Access Control (MAC) - is an access control method where the access to resources is determined by the integrity levels. Different files and resources are added to an access control list where their integrity level will be defined.
+- Mandatory Access Control (MAC) - is an access control method where the access to resources is determined by the integrity levels after being put through an access control list.
 
-- Role-Based Access Control (RBAC) - takes the approach of different users having different roles in a hierarchy of where higher roles will have more permissions and access to resources e.g. read only, read and edit etc.
+- Role-Based Access Control (RBAC) - is where users are given different roles in a hierarchy of where higher roles will have more permissions and access to resources e.g. read only, read and edit etc.
 
-- Discretionary Access Control (DAC) - the most well known example of DAC is smartphone applications, DAC is the restriction of access to objects based on the specifications of said object or the users/groups of which it belongs to. The owner of an application must ask the users permission to perform insecure activities.
+- Discretionary Access Control (DAC) - is the restriction of access to objects based on their specifications and the users/groups of which they belong to. 
 
 ### Why are access controls used?
 
@@ -18,7 +18,7 @@ Access control methods have a number of reasons for they they are used. The main
 
 ### Anti-virus
 
-An anti-virus is a utility software that prevents viruses and other malware from affecting your computer, this is done via a scan which will identify any malware on your computer. There are many anti-virus software's that users are familiar with such as AVG, Avast and Norton etc. There are many features that these anti-virus software's can include:
+An anti-virus is a utility software that prevents malware by scannig through your computer to identify them. Examples of anti-viruses are AVG, Norton and Avast etc. There are many features that these anti-virus software's can include:
 
 - Automatic scans - is a feature included on anti-virus software where the user can select a schedule for when the software will automatically scan the computer whether that be daily, weekly or monthly etc.
 
@@ -28,13 +28,11 @@ An anti-virus is a utility software that prevents viruses and other malware from
 
 ### Why is anti-virus used?
 
-Anti-virus software is very reliable when it comes to improving security. It's very capable of being able to identify malware or threats almost anywhere within your computer system and it is also able to resolve the issue by isolating the identified malware. It is popular amongst organizations as it has the automatic scan feature which will make the software perform scans automatically so it saves the organization time doing it manually. According to [Safety Detectives](https://www.safetydetectives.com/blog/antivirus-statistics/#:~:text=Across%20the%20world%2C%20antivirus%20programs,of%20the%20COVID%2D19%20pandemic.), across the world, anti-virus programs detect 350,000 viruses daily, plus cyber-crime is up 600% due to the COVID-19 pandemic which lead to users making more use of anti-virus programs in the recent years.
+Anti-virus is a popular pick amongst organizations as it has the automatic scan feature which will make the software perform scans automatically so it saves the organization time doing it manually. According to [Safety Detectives](https://www.safetydetectives.com/blog/antivirus-statistics/#:~:text=Across%20the%20world%2C%20antivirus%20programs,of%20the%20COVID%2D19%20pandemic.), across the world, anti-virus programs detect 350,000 viruses daily, plus cyber-crime is up 600% due to the COVID-19 pandemic which lead to users making more use of anti-virus programs in the recent years and proven to be reliable for preventing these cyber-attacks.
 
 ### Firewall
 
 A firewall is another utility software which is used for monitoring network traffic and will shield your computer from any malicious or unnecessary traffic. This means a firewall will also protect your computer from being hacked through the internet. This is a useful tool for protecting your computer from trojan sites as it will prevent trojans from downloading themselves to your computer in the first place, plus you can block trojan sites with the use of firewalls. 
-
-The way a firewall will monitor and deal with the network traffic will depend on how the user intends to use it or the security policies of the organization that is using it. Organizations will need to regularly make updates to the rules contained on the firewall in order to meet their needs. Plus, they need to keep track of unauthorized users as managing the firewall is an important reasonability and there will be risks in allowing too much access. Organizations will also block sites to prevent their employees form being able to access them since they may contain malware.
 
 ### Why are firewalls used?
 
@@ -42,7 +40,7 @@ Firewalls are a very popular choice when it comes to security methods, especiall
 
 ### Security Policy
 
-A security policy is a set of rules created by an organization that determines their approach to maintaining data confidentiality, integrity and availability. The security policy is kept on a document created by the organization for employees to refer to so the are reminded of what and what not to do in order to achieve these three principles of security. Any utility software used by the organization will obviously be used in certain ways depending on their expectations and rules within their security policy.
+A security policy is a set of rules created by an organization that determines their approach to maintaining data confidentiality, integrity and availability. The security policy is kept on a document created by the organization for employees to refer to so the are reminded of what and what not to do.
 
 ### Why are security policies used?
 
@@ -50,15 +48,15 @@ Security policies are a very important feature in organizations for many reasons
 
 ### Software license
 
-Organizations using these types of software leads to software licensing. Software licensing is what has control of how an organization can use any software that it purchases. Every software that an organization purchases will have a license agreement which contains the rules that say what can and can't be done with it, then obviously the organization agrees to that license and have to follow said rules whilst using the software.
+Software licensing is what has control of how an organization can use any software that it purchases. Every software that an organization purchases will have a license agreement which contains the rules that say what can and can't be done with it, then obviously the organization agrees to that license and have to follow said rules whilst using the software.
 
 ### Why are software licenses used?
 
-Software licenses are commonly used and seen throughout all used programs, this is due to their importance and ensuring that software is being used legally by those who purchase/download it. Using unlicensed software is actually illegal as it makes your organization vulnerable to potential security threats. The lower chance of cyber attack as a result of using licensed software can even save organizations money and time as cyber attacks can cost you money in terms of damages and the loss of data or hardware, plus this outcome can waste time as an organization will also need to take time to resolve the issue in order to get back on track.
+Using unlicensed software is actually illegal as it makes your organization vulnerable to potential security threats. The lower chances of cyber attacks as a result of using licensed software can save organizations money and time from damages and prevent their security policy from being breached.
 
 ### Drive imaging
 
-Drive imaging is the process of copying all of the contents from a drive and then storing all of this within a single compressed file. It is saved as an ISO (Identical Storage image of Optical media) file which is similar to a zip file, these files are then used for backing up data or storing data in a more practical way. 
+Drive imaging is the process of copying all of the contents from a drive and then storing all of this within a single compressed file which is known as an ISO (Identical Storage image of Optical media).
 
 ### Why is drive imaging used?
 
@@ -70,7 +68,7 @@ When it comes to the software that organizations use for IT systems management a
 
 ### VNC software 
 
-VNC (Virtual Network Computing) software are open source applications which provide services for screen sharing purposes and this software is available on all operating systems such as Windows and Linux. There are a number of examples of VNC software such as the following:
+VNC (Virtual Network Computing) software are open source applications which provide services for screen sharing purposes. There are a number of examples of VNC software such as the following:
 
 - Remote desktop - is a software that grants you the ability to use another desktop computer from a separate computer you are using. This allows users to access any files/folders, run programs or applications as if they're physically there on the desktop computer they are connected to.
 
@@ -90,15 +88,13 @@ Network monitor software's are applications that home the tools to track anythin
 
 - Network mapping - is the process of identifying all assets that are linked to a network, a network map is then created which is a diagram of the network with every single device that is connected to it.
 
-- Security - is essential when it comes to networks. Monitoring the network will improve the security as it places your crucial systems and devices under examination.
-
 ### Why is network monitor software used?
 
-Network monitor software is very commonly used amongst organizations for their benefits on security and efficiency. Network monitor software improves the security for organizations as it helps to identify potential threats before they can affect the organizations systems. This is why it is also efficient as it allows organizations to work the an unlikely chance of experiencing holdups from malware affecting their workflow and then having to deal with the issue. This will also save money as they wont have to pay for any damages that have been caused by malware.
+Network monitor software is very commonly used amongst organizations for their benefits on security and efficiency. Network monitor software improves the security for organizations as it helps to identify potential threats before they can affect the organizations systems which prevents organizations from having to experience holdups therefore saving them time and money.
 
 ### Fault log database and report forms
 
-A fault log database is a table which stores the data of a reported fault which is received from a submitted report form from a random user. A report form is contains a variety of checkboxes for the user to fill in to specify the users contacts, the fault they have on their device and if they may need a technician, when the form is submitted it will be stored in the database so it the organization that owns the database can establish which user has which issue, they will also have an ID included in the database for identification.
+A fault log database is a table which stores the data of a reported fault which is received from a submitted report form from a random user. A report form is what contains a variety of information that the user has put in which will then be stored on the database e.g. contact details, fault details, name etc.
 
 ### Why are fault logs databases and report forms used?
 
@@ -108,11 +104,11 @@ Fault log databases are very commonly used by organizations who specializes in r
 
 Troubleshooting is a process that is used for locating faults and the cause of the faults within a computer, it is also used to provide a solution for fixing and solving the issues in order to restore any software to its original state. There are a number of features and other software's that are used for similar purposes such as the following:
 
-- Restoro - is a third party software tool that organizes computer performance and will fix a number of errors which can be caused by malware. Unlike most other security software's it is on-demand so it can be used to fix these issues straight after they have occurred. This will prevent the computers performance from decreasing due to errors caused by malware making it a smoother experience for users.
+- Restoro - is a third party software tool that organizes computer performance and will fix a number of errors which can be caused by malware and is on-demand so it can be used straight away.
 
-- Defrag - is the process of organizing storage on your computer by integrating files and data that are saved on your hard drive. When there is a lack of space on your drive to try and store an entire file, they'll be broken down into smaller pieces that are known as fragments, the fragments will be reconstructed into a file.
+- Defrag - is the process of organizing storage on your computer by integrating files and data that are saved on your hard drive. 
 
-- Scandisks - is a utility which allows a computer to scan for any corrupted files or potential hard drive issues and it will even attempt to fix these problems. This utility is no longer available with recent versions of Windows OS and was replaced with a new version known as CHKDSK and it obviously has the same purposes as its predecessor.
+- Scandisks - is a utility which allows a computer to scan for any corrupted files or potential hard drive issues and it will even attempt to fix these problems. This was replaced by CHKDSK for more later versions of windows.
 
 ### Why is Windows trouble-shooter used?
 
@@ -130,7 +126,7 @@ DISM is mainly used for repairing files that are either out-of-date or corrupted
 
 ### Drive Mapping
 
-A mapped drive is a shortcut to a drive that is found within a different computer. The shortcut that's on your computer will have its own letter that is assigned to so therefore it looks similar to a local hard drive. However all of the files on that drive are actually stored on a completely different computer.
+A mapped drive is a shortcut to a drive that is found within a different computer. The shortcut will have its own letter that it is assigned to so therefore it looks similar to a local hard drive. However all of the files on that drive are actually stored on a completely different computer.
 
 ### Why is drive mapping used?
 
@@ -144,22 +140,6 @@ The installation of some utility software's such as anti-viruses and firewalls a
 
 VNC is also a great tool as it saves users money and time buying hardware and having to access files on a computer without having to physically be there. However, VNC has a similar weakness to anti-virus and firewall where at times it can potentially be quite slow at times. This is because VNC relies on an internet connection in order to transmit data, so the speed of the your connection can affect the performance of the software. 
 
-All of these tools and systems can also be great for usability, for example windows trouble-shooter can automatically fix issues that your computer has which makes it an easier experience for users as they would not require knowledge of how to fix the issue as the software does it for them. Anti-virus also has this benefit as users can use automatic scans to have the software scan to the time they schedule it so they don't have to scan manually which saves them time.
+All of these tools and systems can also be great in terms of usability, for example windows trouble-shooter can automatically fix issues that your computer has which makes it an easier experience for users as they would not require knowledge of how to fix the issue as the software does it for them. Anti-virus also has this benefit as users can use automatic scans to have the software scan to the time they schedule it so they don't have to scan manually which saves them time.
 
 In conclusion, it is pretty important to find good stability between what these tools, software's and systems offer. Using multiple of these software's can affect performance and usability in order to have good security so you should try your best to level out security, performance and usability in order to have the most smooth experience possible.
-
-
-
-
-
-
-
-
- 
-
- 
- 
-
-
-
-
