@@ -84,7 +84,7 @@ VNC software is used mainly because of the benefits of it saving users time and 
 
 ### Network monitor software
 
-Network monitor software's are applications that home the tools to track anything within a computer network such as the network traffic, bandwidth, potential malware and more. There are many examples of network monitor software's that are all used for this purpose such as Paessler PRTG, Solar Winds and Manage Engine etc. Here are the purposes of network monitor software in more detail:
+Network monitor software's are applications that home the tools to track anything within a computer network such as the network traffic, bandwidth, potential malware and more. There are many examples of network monitor software's that are all used for this purpose such as Paessler PRTG, Solar Winds and Manage Engine etc. Here are the activities you can perform with NMS:
 
 - Traffic monitoring - is the process of examining any incoming and outgoing data traffic within a network by using the the network monitor software. The purpose of the monitoring traffic is for the sake of tracking down any potential network issues to ensure good quality of service for applications and the bandwidth.
 
