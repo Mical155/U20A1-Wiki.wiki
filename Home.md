@@ -76,7 +76,7 @@ VNC (Virtual Network Computing) software are open source applications which prov
 
 ### Why is VNC software used?
 
-VNC software is used mainly because of the benefits of it saving users time and money. VNC saves you these to as it allows users to use more recent programs on older computers, therefore it saves you money as it lowers the hardware requirements. VNC will also save users time as it allows users to access files and applications on a computer without having to be physically present. Here is an explanation of how vnc tracking can be used to prevent data breaches on [action1](https://www.action1.com/how-to-prevention-data-breaches-with-help-of-vnc-tracking/)'s website.
+VNC software is used mainly because of the benefits of it saving users time and money. VNC saves you these to as it allows users to use more recent programs on older computers, therefore it saves you money as it lowers the hardware requirements. VNC will also save users time as it allows users to access files and applications on a computer without having to be physically present. Here is an explanation of how vnc tracking can be used to prevent data breaches on [action1's](https://www.action1.com/how-to-prevention-data-breaches-with-help-of-vnc-tracking/) website.
 
 ### Network monitor software
 
