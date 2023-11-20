@@ -142,4 +142,6 @@ All of these tools and systems can also be great in terms of usability, for exam
 
 All of these tools ar better in different situations than others for a variety of reasons. For example, data backups and DISM are sused for similar purposes however data backups tend to be th more preferable choice, the main reason is that DISM is a command-line tool so it can seem complicated to some users who haven't got much knowledge about the tool so they would instead prfer using data backup softwares like AOMEI.
 
+Another similar situation is choosing between access control and firewalls to process data traffic for security threats. Access controls can be better for a number of reasons, firstly they can be applied to different networks. They can also process traffic faster than firewalls sinc they don't require any additional hardware or software. However, firewall can provide more robust security as thy can inspect data traffic at different layers and can apply better rules and policies.
+
 In conclusion, it is pretty important to find good stability between what these tools, software's and systems offer. Using multiple of these software's can affect performance and usability in order to have good security so you should try your best to level out security, performance and usability in order to have the most smooth experience possible.
