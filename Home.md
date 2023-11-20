@@ -140,4 +140,6 @@ VNC is also a great tool as it saves users money and time buying hardware and ha
 
 All of these tools and systems can also be great in terms of usability, for example windows trouble-shooter can automatically fix issues that your computer has which makes it an easier experience for users as they would not require knowledge of how to fix the issue as the software does it for them. Anti-virus also has this benefit as users can use automatic scans to have the software scan to the time they schedule it so they don't have to scan manually which saves them time.
 
+All of these tools ar better in different situations than others for a variety of reasons. For example, data backups and DISM are sused for similar purposes however data backups tend to be th more preferable choice, the main reason is that DISM is a command-line tool so it can seem complicated to some users who haven't got much knowledge about the tool so they would instead prfer using data backup softwares like AOMEI.
+
 In conclusion, it is pretty important to find good stability between what these tools, software's and systems offer. Using multiple of these software's can affect performance and usability in order to have good security so you should try your best to level out security, performance and usability in order to have the most smooth experience possible.
