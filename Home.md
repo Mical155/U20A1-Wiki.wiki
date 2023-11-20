@@ -88,7 +88,7 @@ Network monitor software's are applications that home the tools to track anythin
 
 ### Why is network monitor software used?
 
-Network monitor software is very commonly used amongst organizations for their benefits on security and efficiency. Network monitor software improves the security for organizations as it helps to identify potential threats before they can affect the organizations systems which prevents organizations from having to experience holdups therefore saving them time and money.
+Network monitor software is very commonly used amongst organizations for their benefits on security and efficiency. Network monitor software improves the security for organizations as it helps to identify potential threats before they can affect the organizations systems which prevents organizations from having to experience holdups therefore saving them time and money. Here is a case study from [datadoghq](https://www.datadoghq.com/knowledge-center/network-monitoring/) which goes through the benefits of NMS and th many diffrnt ways on can use it.
 
 ### Fault log database and report forms
 
@@ -110,7 +110,7 @@ Troubleshooting is a process that is used for locating faults and the cause of t
 
 ### Why is Windows trouble-shooter used?
 
-Windows trouble-shooter has multiple reasons as to why it is used by many users. Firstly, it is reliable for users who don't have great knowledge of computers as windows trouble-shooter automatically finds and fixes the problem for them and they wouldn't have to know how to fix it themselves. Secondly, trouble-shooter is best for the faults that are most commonly going to occur which would allow users to make more use out of it when it is needed and it will provide you with more solutions if necessary.
+Windows trouble-shooter has multiple reasons as to why it is used by many users. Firstly, it is reliable for users who don't have great knowledge of computers as windows trouble-shooter automatically finds and fixes the problem for them and they wouldn't have to know how to fix it themselves. Secondly, trouble-shooter is best for the faults that are most commonly going to occur which would allow users to make more use out of it when it is needed and it will provide you with more solutions if necessary. Here is a guide on how to use windows troubleshootr on windows 10/11 from [minitool](https://www.minitool.com/data-recovery/windows-11-10-troubleshooter.html), it also goes through the practical advantages of troubleshooter.
 
 ### DISM and SFC 
 
@@ -120,7 +120,7 @@ SFC (System File Checker) - is another command-line tool which will allow you to
 
 ### Why is DISM and SFC used?
 
-DISM is mainly used for repairing files that are either out-of-date or corrupted which will prevent users from possibly losing any important data that they may need to view or use. SFC is used for the same reason as DISM which is repairing corrupted files to prevent the loss of data, another benefit is that if SFC is unable to resolve the issue, DISM gets employed so therefore it is unlikely for them to not be able to fix issues thus being reliable tools.
+DISM is mainly used for repairing files that are either out-of-date or corrupted which will prevent users from possibly losing any important data that they may need to view or use. SFC is used for the same reason as DISM which is repairing corrupted files to prevent the loss of data, another benefit is that if SFC is unable to resolve the issue, DISM gets employed so therefore it is unlikely for them to not be able to fix issues thus being reliable tools. DISM and SFC are command-line tools so they can seem complicated to use at first for some users but here is a guide on how to use these two on [howtogeek](https://www.howtogeek.com/222532/how-to-repair-corrupted-windows-system-files-with-the-sfc-and-dism-commands/) and it even goes through when you should use them such as after experiencing blue screens, crashes, application fails and other issues.
 
 ### Drive Mapping
 
@@ -128,7 +128,7 @@ A mapped drive is a shortcut to a drive that is found within a different compute
 
 ### Why is drive mapping used?
 
-Some local backup programs will allow users to make use of drive mapping, this allows users to backup files over a network to a different computer so multiple people can share access to the same file allowing users to do collaborative work. Plus, users can have the ability to backup data from any file they are accessing through a mapped drive instead of doing it from their local computer which makes drive mapping pretty efficient when it comes to backing up files.
+Some local backup programs will allow users to make use of drive mapping, this allows users to backup files over a network to a different computer so multiple people can share access to the same file allowing users to do collaborative work. Plus, users can have the ability to backup data from any file they are accessing through a mapped drive instead of doing it from their local computer which makes drive mapping pretty efficient when it comes to backing up files. Drive mapping is very common when it comes to system administrators and driv mapping can be done using group policy, here is a website [blog.netwrix](https://blog.netwrix.com/2019/06/20/map-network-drives-or-shared-folders-using-group-policy-in-8-easy-steps/) which provides a guide on how to use drive mapping with the use of group policy.
 
 ## Evaluation 
 
