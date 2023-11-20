@@ -14,7 +14,7 @@ Access control is a security feature which allows certain users to have control 
 
 ### Why are access controls used?
 
-Access control methods have a number of reasons for they they are used. The main reason is they are used to maintain the confidentiality of data as they only allow certain users who are authorized to access certain data. It also ensures the integrity of data as this prevents unauthorized users from being able to make unauthorized changes to sensitive data and making complications for organizations.
+Access control methods have a number of reasons for they they are used. The main reason is they are used to maintain the confidentiality of data as they only allow certain users who are authorized to access certain data. It also ensures the integrity of data as this prevents unauthorized users from being able to make unauthorized changes to sensitive data and making complications for organizations. Thr are many other benefits that access controls have to offer, here is a case study on [morefeild](https://morefield.com/blog/benefits-of-an-access-control-system/) which explains the advantages of access controls such as ease of access, money saving and th protection of confidential data, plus who it is most commonly used by such as the government, eductaion systems and health care etc.
 
 ### Anti-virus
 
